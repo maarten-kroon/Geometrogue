@@ -1,12 +1,19 @@
 using UnityEngine;
 
-public class KamikazeEnemy : MovableObject
+public class KamikazeBehaviour : MovableObject
 {
     [SerializeField]
     private Player _player;
 
     [SerializeField]
     private int _rotationSpeed;
+
+    public GameObject GameObject => gameObject;
+
+    private void Start()
+    {
+        _player = FindAnyObjectByType<Player>();
+    }
 
     protected override void Update()
     {
