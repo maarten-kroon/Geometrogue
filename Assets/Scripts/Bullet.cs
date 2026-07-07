@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Bullet : MovableObject
+public class Bullet : AutoDeactivateObject
 {
     [SerializeField]
     private int _damage;
